@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gita Zanubah - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .font-retro { font-family: 'DM Serif Display', serif; }
+        section { scroll-margin-top: 80px; }
+        .blob { position: fixed; border-radius: 50%; filter: blur(60px); z-index: -1; opacity: 0.5; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+        .contact-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="min-h-screen px-4">
+
+    <div class="blob w-72 h-72 bg-purple-200 top-10 left-10"></div>
+    <div class="blob w-96 h-96 bg-blue-200 bottom-10 right-10"></div>
+
+    <nav class="fixed top-4 w-full max-w-2xl mx-auto left-0 right-0 z-50 bg-white/80 backdrop-blur-md rounded-full shadow-lg border border-gray-200 px-6 py-3 flex justify-between items-center">
+        <a href="#home" class="font-retro text-lg font-bold text-indigo-900">GITA ZANUBAH</a>
+        <div class="flex gap-4 text-sm font-semibold text-gray-600">
+            <a href="#home" class="hover:text-indigo-600 transition-colors">Home</a>
+            <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+            <a href="#skills" class="hover:text-indigo-600 transition-colors">Skills</a>
+            <a href="#project" class="hover:text-indigo-600 transition-colors">Project</a>
+            <a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-2xl mx-auto space-y-24 pb-40">
+        
+        <section id="home" class="min-h-screen flex flex-col items-center justify-center text-center">
+            <span class="text-indigo-600 font-bold tracking-[0.3em] text-[10px] mb-4">WELCOME TO MY PORTFOLIO</span>
+            <h1 class="text-6xl md:text-7xl font-retro text-indigo-950 animate-pulse leading-none">
+                Hello! I am Gita
+            </h1>
+            <p class="text-gray-500 uppercase tracking-[0.2em] text-xs mt-6 font-semibold max-w-xs md:max-w-none">
+                COMPUTER ENGINEERING STUDENT | IoT ENTHUSIAST
+            </p>
+            <p class="text-gray-400 text-sm mt-4 font-light italic">"Crafting hardware solutions and exploring the future of system integration."</p>
+            
+            <a href="#about" class="mt-10 px-8 py-3 bg-indigo-900 text-white rounded-full text-xs font-bold tracking-widest hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200">
+                SELENGKAPNYA TENTANG SAYA ↓
+            </a>
+        </section>
+
+        <section id="about" class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col md:flex-row items-center gap-8">
+            <div class="w-48 h-48 rounded-2xl overflow-hidden border-4 border-indigo-50 shadow-lg animate-float">
+                <img src="me.jpg.jpeg" class="w-full h-full object-cover">
+            </div>
+            <div class="flex-1">
+                <h3 class="font-retro text-xl text-indigo-950 mb-3">Hi, Saya Gita Zanubah</h3>
+                <p class="text-gray-600 leading-relaxed font-light text-[14px]">
+                    Saya mahasiswi Teknik Komputer yang memiliki ketertarikan pada dunia teknologi, khususnya Internet of Things (IoT), pemrograman, dan pengembangan sistem. Saya senang belajar hal-hal baru dan menerapkannya dalam berbagai proyek untuk meningkatkan kemampuan serta menambah pengalaman belajar.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="space-y-6">
+            <h3 class="text-2xl font-retro text-indigo-950">Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-indigo-600 text-white p-5 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <h4 class="font-bold mb-1 text-sm">Programming</h4>
+                    <p class="text-indigo-100 text-[11px] leading-relaxed italic">Sedang aktif mengeksplorasi logika pemrograman C++, Python, dan JavaScript.</p>
+                </div>
+                <div class="bg-blue-500 text-white p-5 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <h4 class="font-bold mb-1 text-sm">IoT</h4>
+                    <p class="text-blue-100 text-[11px] leading-relaxed italic">Dalam tahap pengembangan pemahaman mengenai integrasi perangkat keras dengan cloud.</p>
+                </div>
+                <div class="bg-purple-500 text-white p-5 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <h4 class="font-bold mb-1 text-sm">Hardware</h4>
+                    <p class="text-purple-100 text-[11px] leading-relaxed italic">Sedang mendalami perancangan sirkuit dan prototyping ESP32 serta Arduino.</p>
+                </div>
+                <div class="bg-indigo-400 text-white p-5 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <h4 class="font-bold mb-1 text-sm">Software</h4>
+                    <p class="text-indigo-100 text-[11px] leading-relaxed italic">Fokus pada pembelajaran aplikasi pendukung otomasi dan efisiensi kode sistem.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="project" class="space-y-6">
+            <h3 class="text-2xl font-retro text-indigo-950">Featured Projects</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-3 rounded-2xl shadow-sm border border-gray-100 group">
+                    <div class="overflow-hidden rounded-xl mb-3 h-40">
+                        <img src="parkirrr.jpeg.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+                    </div>
+                    <h4 class="font-semibold text-indigo-950 text-sm">Smart Parking Lock System</h4>
+                    <p class="text-gray-400 text-[11px] mt-2 leading-relaxed">Monitoring status parkir real-time menggunakan sensor ultrasonik dan ESP32.</p>
+                </div>
+                <div class="bg-white p-3 rounded-2xl shadow-sm border border-gray-100 group">
+                    <div class="overflow-hidden rounded-xl mb-3 h-40">
+                        <img src="lampuu.jpeg.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+                    </div>
+                    <h4 class="font-semibold text-indigo-950 text-sm">Kontrol Lampu Otomatis (LDR)</h4>
+                    <p class="text-gray-400 text-[11px] mt-2 leading-relaxed">Sistem pencahayaan pintar yang merespon intensitas cahaya lingkungan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="bg-indigo-950 text-white p-12 rounded-3xl text-center relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-indigo-800 rounded-full blur-3xl opacity-30"></div>
+            <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-800 rounded-full blur-3xl opacity-30"></div>
+            
+            <h3 class="text-2xl font-retro mb-8 relative z-10">Contact</h3>
+            <div class="flex flex-col md:flex-row justify-center gap-10 relative z-10">
+                <div class="contact-card">
+                    <p class="text-indigo-400 text-[10px] uppercase tracking-widest mb-1">Instagram</p>
+                    <a href="https://instagram.com/geitazh" target="_blank" class="font-bold tracking-wide hover:text-blue-300">@geitazh</a>
+                </div>
+                <div class="contact-card">
+                    <p class="text-indigo-400 text-[10px] uppercase tracking-widest mb-1">Email</p>
+                    <p class="font-bold tracking-wide">gzanubah@gmail.com</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
